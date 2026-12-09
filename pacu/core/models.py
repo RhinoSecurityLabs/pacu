@@ -85,6 +85,7 @@ class PacuSession(Base, ModelUpdateMixin):
         'GuardDuty',
         'IAM',
         'Inspector',
+        'KMS',
         'Lambda',
         'Lightsail',
         'MQ',
@@ -134,6 +135,7 @@ class PacuSession(Base, ModelUpdateMixin):
     GuardDuty = Column(JSONType, nullable=False, default=dict)
     IAM = Column(JSONType, nullable=False, default=dict)
     Inspector = Column(JSONType, nullable=False, default=dict)
+    KMS = Column(JSONType, nullable=False, default=dict)
     Lambda = Column(JSONType, nullable=False, default=dict)
     Lightsail = Column(JSONType, nullable=False, default=dict)
     MQ = Column(JSONType, nullable=False, default=dict)

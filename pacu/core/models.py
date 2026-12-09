@@ -92,6 +92,7 @@ class PacuSession(Base, ModelUpdateMixin):
         'SecretsManager',
         'Shield',
         'SNS',
+        'SQS',
         'SSM',
         'VPC',
         'WAF',
@@ -141,6 +142,7 @@ class PacuSession(Base, ModelUpdateMixin):
     S3 = Column(JSONType, nullable=False, default=dict)
     SecretsManager = Column(JSONType, nullable=False, default=dict)
     SNS = Column(JSONType, nullable=False, default=dict)
+    SQS = Column(JSONType, nullable=False, default=dict)
     SSM = Column(JSONType, nullable=False, default=dict)
     Shield = Column(JSONType, nullable=False, default=dict)
     VPC = Column(JSONType, nullable=False, default=dict)

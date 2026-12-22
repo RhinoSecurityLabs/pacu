@@ -497,7 +497,6 @@ BRUTEFORCE_TESTS = {
         "list_fleets"
     ],
     "globalaccelerator": [
-        "describe_accelerator_attributes",
         "list_accelerators"
     ],
     "glue": [
@@ -605,15 +604,7 @@ BRUTEFORCE_TESTS = {
         "list_things",
         "list_topic_rules",
         "list_v2_logging_levels"
-    ],
-    "iotanalytics": [
-        "describe_logging_options",
-        "list_channels",
-        "list_datasets",
-        "list_datastores",
-        "list_pipelines"
-    ],
-    "kafka": [
+    ],    "kafka": [
         "list_clusters"
     ],
     "kinesis": [
@@ -746,25 +737,7 @@ BRUTEFORCE_TESTS = {
         "list_qualification_requests",
         "list_reviewable_hi_ts",
         "list_worker_blocks"
-    ],
-    "opsworks": [
-        "describe_agent_versions",
-        "describe_apps",
-        "describe_commands",
-        "describe_deployments",
-        "describe_ecs_clusters",
-        "describe_elastic_ips",
-        "describe_elastic_load_balancers",
-        "describe_instances",
-        "describe_layers",
-        "describe_my_user_profile",
-        "describe_operating_systems",
-        "describe_permissions",
-        "describe_raid_arrays",
-        "describe_user_profiles",
-        "describe_volumes"
-    ],
-    "opworks": [
+    ],    "opworks": [
         "describe_account_attributes",
         "describe_backups",
         "describe_servers"
@@ -905,16 +878,7 @@ BRUTEFORCE_TESTS = {
     "rekognition": [
         "list_collections",
         "list_stream_processors"
-    ],
-    "robomaker": [
-        "list_deployment_jobs",
-        "list_fleets",
-        "list_robot_applications",
-        "list_robots",
-        "list_simulation_applications",
-        "list_simulation_jobs"
-    ],
-    "route53": [
+    ],    "route53": [
         "get_health_check_count",
         "get_hosted_zone_count",
         "get_traffic_policy_instance_count",
@@ -1121,11 +1085,7 @@ BRUTEFORCE_TESTS = {
         "describe_activities",
         "describe_users",
         "get_resources"
-    ],
-    "worklink": [
-        "list_fleets"
-    ],
-    "workmail": [
+    ],    "workmail": [
         "list_organizations"
     ],
     "workspaces": [

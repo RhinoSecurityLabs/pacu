@@ -60,9 +60,9 @@ FROM cgr.dev/chainguard/python:latest AS runtime
 
 LABEL org.opencontainers.image.title="pacu" \
       org.opencontainers.image.description="Pacu AWS exploitation framework (shell-less distroless CLI)" \
-      org.opencontainers.image.source="https://github.com/RhinoSecurityLabs/pacu" \
-      pacu.version="1.7.0" \
-      maintainer="Rhino Assessment Team <pacu@rhinosecuritylabs.com>"
+      org.opencontainers.image.source="https://github.com/RhinoSecurityLabs/pacu"
+LABEL maintainer="Rhino Assessment Team <pacu@rhinosecuritylabs.com>"
+LABEL pacu.version="1.8.0"
 
 WORKDIR /app
 
